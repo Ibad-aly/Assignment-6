@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Student Registration Form</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #ffffff;
+    }
+
+    .form-container {
+      background-color: #6a5acd; /* purple background */
+      color: white;
+    }
+
+    table {
+      width: 100%;
+      color: white;
+    }
+
+ 
+    input[type="text"],
+    input[type="number"],
+    input[type="email"],
+    select,
+    textarea {
+      width: 250px;
+      padding: 5px;
+    }
+
+    textarea {
+      height: 60px;
+    }
+
+    .short-input {
+      width: 80px;
+    }
+
+    .small-input {
+      width: 100px;
+    }
+
+    .tiny-input {
+      width: 50px;
+    }
+
+    .checkbox-group label {
+      margin-right: 15px;
+    }
+
+    .qual-table input {
+      width: 100%;
+    }
+
+    .buttons {
+      text-align: center;
+      margin-top: 20px;
+    }
+
+    input[type="submit"],
+    input[type="reset"]
+   
+  </style>
+</head>
+<body>
+
+  <div class="form-container">
+    <form>
+
+      <table>
+        <tr>
+          <td>FIRST NAME</td>
+          <td><input type="text" maxlength="30"> <span class="note">(max 30 characters a-z and A-Z)</span></td>
+        </tr>
+        <tr>
+          <td>LAST NAME</td>
+          <td><input type="text" maxlength="30"> <span class="note">(max 30 characters a-z and A-Z)</span></td>
+        </tr>
+        <tr>
+          <td>DATE OF BIRTH</td>
+          <td>
+            Day: <input type="text" class="tiny-input">
+            Month: <input type="text" class="tiny-input">
+            Year: <input type="text" class="tiny-input">
+          </td>
+        </tr>
+        <tr>
+          <td>EMAIL ID</td>
+          <td><input type="email"></td>
+        </tr>
+        <tr>
+          <td>MOBILE NUMBER</td>
+          <td><input type="text" maxlength="10"> <span class="note">(10 digit number)</span></td>
+        </tr>
+        <tr>
+          <td>GENDER</td>
+          <td>
+            <input type="radio" name="gender" value="male"> Male
+            <input type="radio" name="gender" value="female"> Female
+          </td>
+        </tr>
+        <tr>
+          <td>ADDRESS</td>
+          <td><textarea></textarea></td>
+        </tr>
+        <tr>
+          <td>CITY</td>
+          <td><input type="text" maxlength="30"> <span class="note">(max 30 characters a-z and A-Z)</span></td>
+        </tr>
+        <tr>
+          <td>PIN CODE</td>
+          <td><input type="text" maxlength="6"> <span class="note">(6 digit number)</span></td>
+        </tr>
+        <tr>
+          <td>STATE</td>
+          <td><input type="text" maxlength="30"> <span class="note">(max 30 characters a-z and A-Z)</span></td>
+        </tr>
+        <tr>
+          <td>COUNTRY</td>
+          <td><input type="text" value="Pakistan" readonly></td>
+        </tr>
+        <tr>
+          <td>HOBBIES</td>
+          <td class="checkbox-group">
+            <label><input type="checkbox"> Drawing</label>
+            <label><input type="checkbox"> Singing</label>
+            <label><input type="checkbox"> Dancing</label>
+            <label><input type="checkbox"> Sketching</label>
+            <label>Others: <input type="text" class="small-input"></label>
+          </td>
+        </tr>
+        <tr>
+          <td>QUALIFICATION</td>
+          <td>
+            <table border="1" class="qual-table">
+              <tr>
+                <th>Sl.No.</th>
+                <th>Examination</th>
+                <th>Board</th>
+                <th>Percentage</th>
+                <th>Year of Passing</th>
+              </tr>
+              <tr>
+                <td>1</td>
+                <td>Class X</td>
+                <td><input type="text" maxlength="10"></td>
+                <td><input type="text" maxlength="5"></td>
+                <td><input type="text" maxlength="4"></td>
+              </tr>
+              <tr>
+                <td>2</td>
+                <td>Class XII</td>
+                <td><input type="text" maxlength="10"></td>
+                <td><input type="text" maxlength="5"></td>
+                <td><input type="text" maxlength="4"></td>
+              </tr>
+              <tr>
+                <td>3</td>
+                <td>Graduation</td>
+                <td><input type="text" maxlength="10"></td>
+                <td><input type="text" maxlength="5"></td>
+                <td><input type="text" maxlength="4"></td>
+              </tr>
+              <tr>
+                <td>4</td>
+                <td>Masters</td>
+                <td><input type="text" maxlength="10"></td>
+                <td><input type="text" maxlength="5"></td>
+                <td><input type="text" maxlength="4"></td>
+              </tr>
+            </table>
+            <span class="note">(10 char max) (upto 2 decimal)</span>
+          </td>
+        </tr>
+        <tr>
+          <td>COURSES APPLIED FOR</td>
+          <td class="checkbox-group">
+            <label><input type="checkbox"> BCA</label>
+            <label><input type="checkbox"> B.Com</label>
+            <label><input type="checkbox"> B.Sc</label>
+            <label><input type="checkbox"> B.A</label>
+          </td>
+        </tr>
+      </table>
+
+      <div class="buttons">
+        <input type="submit" value="Submit">
+        <input type="reset" value="Reset">
+      </div>
+    </form>
+  </div>
+
+</body>
+</html>
+
+
